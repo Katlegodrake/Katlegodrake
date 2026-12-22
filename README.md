@@ -2,7 +2,7 @@
 
 **Data & Statistical Analyst · PhD Candidate · South Africa**
 
-I work on payment reconciliation, collections reporting, and campaign persistency. At the University of Pretoria, I research how mixtures of multivariate adaptive regression splines (MARS) can model nonlinear relationships while keeping each component interpretable.
+I build statistical models and analyse payment and collections data. At the University of Pretoria, I research how mixtures of multivariate adaptive regression splines (MARS) can model nonlinear relationships while keeping each component interpretable.
 
 ## Portfolio project in development
 
